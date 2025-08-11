@@ -1,0 +1,38 @@
+create table Student(
+STUDENT_ID number primary key,
+FIRST_NAME varchar(50) not null,
+LAST_NAME varchar(50) not null,
+G char(1) not null,
+DATE_OF_BI date not null,
+EMAIL varchar(50) not null,
+PHONE number(10) unique,
+DEPARTMENT varchar(50) not null,
+YEAR_OF_STUDY number(1) not null,
+CGPA number(4,2) not null
+);
+
+
+
+Insert into Student1 values (1,'Aarav','Sharma','M','15-JUN-03','aarav.sharma@example.com',9876543210,'Computer Science',3,8.20);
+Insert into Student1 values (2,'Diya','Mehta','F','15-NOV-03','diya.mehta@example.com',9876543211,'Electronics',4,8.80);
+Insert into Student1 values (3,'Rohan','Verma','M','03-FEB-04','dcl@gmail.com',9876543212,'Mechanical',2,7.50);
+Insert into Student1 values (4,'Isha','Patel','F','19-SEP-03','isha.patel@example.com',9876543213,'Civil',3,8.10);
+Insert into Student1 values (5,'Karan','Rao','M','10-DEC-01','dcl@gmail.com',9876543214,'IT',4,7.90);
+Insert into Student1 values (6,'Sneha','Singh','F','08-AUG-02','sneha.singh@example.com',9876543215,'Computer Science',4,9.00);
+Insert into Student1 values (7,'Rahul','Gupta','M','21-MAY-03','rahul.gutpa@example.com',9876543216,'Electronics',3,7.60);
+Insert into Student1 values (8,'Ananya','Joshi','F','12-JAN-04','dcl@gmail.com',9876543217,'Mechanical',2,8.30);
+Insert into Student1 values (9,'Yash','Kapoor','M','30-MAR-02','yash.kapoor@example.com',9876543218,'Civil',4,7.40);
+Insert into Student1 values (10,'Priya','Chawla','F','16-JUL-03','dcl@gmail.com',9876543219,'IT',3,8.70);
+Insert into Student1 values (11,'Amit','Kumar','M','05-OCT-04','amit.kumar@example.com',9876543220,'Computer Science',2,7.80);
+Insert into Student1 values (12,'Meera','Desai','F','14-MAy-01','meera.desai@example.com',9876543221,'Electronics',4,9.10);
+Insert into Student1 values (13,'Nikhil','Bansal','M','27-SEP-02','dcl@gmail.com',9876543222,'Mechanical',3,8.00);
+Insert into Student1 values (14,'Tanya','Reddy','F','11-MAR-03','tanya.reddy@example.com',9876543223,'Civil',3,7.90);
+Insert into Student1 values (15,'Vikram','Naik','M','07-APR-04','dcl@gmail.com',9876543224,'IT',2,8.50);
+Insert into Student1 values (16,'Neha','Gill','F','20-JAN-02','neha.gill@example.com',9876543225,'Computer Science',4,8.90);
+Insert into Student1 values (17,'Siddharth','Taneja','M','25-AUG-03','siddharth.taneja@example.com',9876543226,'Electronics',3,8.40);
+Insert into Student1 values (18,'Kritika','Malhotra','F','28-FEB-01','Kritika.malhotra@example.com',9876543227,'Mechanical',4,7.70);
+Insert into Student1 values (19,'Aditya','Sen','M','18-DEC-04','dcl@gmail.com',9876543228,'Civil',2,7.60);
+Insert into Student1 values (20,'Pooja','Nair','F','22-JAN-03','pooja.nair@example.com',9876543229,'IT',3,8.80);
+
+
+
